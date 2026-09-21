@@ -4,7 +4,7 @@ import {defineArrayMember, defineField, defineType} from 'sanity'
 /**
  * SERVICE → SANITY WORKFLOW
  * 1. Create / edit a Service in Studio
- * 2. Title, image and description (same editor as blog posts)
+ * 2. Title, image and description (same editor as case studies)
  * 3. SEO tab is used for the public service page meta
  */
 export const serviceType = defineType({
@@ -91,7 +91,7 @@ export const serviceType = defineType({
       title: 'Description',
       type: 'blockContent',
       group: 'content',
-      description: 'Intro copy on the service page. Same editor as blog posts.',
+      description: 'Intro copy on the service page. Same editor as case studies.',
     }),
     defineField({
       name: 'steps',

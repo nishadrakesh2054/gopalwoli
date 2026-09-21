@@ -4,31 +4,31 @@ import { Breadcrumb } from "@/components/layout/Breadcrumb";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { Container } from "@/components/ui/Container";
 import { getPosts } from "@/lib/posts";
-import { blogIndexJsonLd, pageMetadata } from "@/lib/seo";
+import { caseStudiesIndexJsonLd, pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Blog",
+  title: "Case Studies",
   description:
-    "Guides on home loans, first-home buying, refinancing and property finance from Canberra mortgage broker Gopal Woli.",
-  path: "/blog",
-  ogTitle: "Home loan and finance articles | Gopal Woli",
+    "Real client outcomes and finance journeys with Canberra mortgage broker Gopal Woli — first home, refinance, investment and more.",
+  path: "/case-studies",
+  ogTitle: "Case studies | Gopal Woli Mortgage Broker",
 });
 
-export default async function BlogPage() {
+export default async function CaseStudiesPage() {
   const posts = await getPosts();
 
   return (
     <>
-      <JsonLd data={blogIndexJsonLd()} />
-      <Breadcrumb title="Blog" />
+      <JsonLd data={caseStudiesIndexJsonLd()} />
+      <Breadcrumb title="Case Studies" />
       <section className="reveal bg-white py-12 md:py-16">
         <Container>
           <div className="mb-8">
             <h2 className="text-[28px] font-bold tracking-tight text-ink md:text-[32px]">
-              Latest articles
+              Latest case studies
             </h2>
             <p className="mt-2 max-w-2xl text-[15.5px] text-body">
-              General reading on home loans, first-home buying, refinancing and property finance.
+              Client journeys and practical finance stories — first home, refinance, investment and more.
             </p>
           </div>
           {posts.length ? (
@@ -36,7 +36,7 @@ export default async function BlogPage() {
               {posts.map((post) => (
                 <BlogCard
                   key={post.slug}
-                  href={`/blog/${post.slug}`}
+                  href={`/case-studies/${post.slug}`}
                   image={post.image}
                   imageAlt={post.imageAlt}
                   category={post.category}
@@ -47,7 +47,9 @@ export default async function BlogPage() {
               ))}
             </div>
           ) : (
-            <p className="text-[15.5px] text-muted">Articles will appear here once they are published.</p>
+            <p className="text-[15.5px] text-muted">
+              Case studies will appear here once they are published.
+            </p>
           )}
         </Container>
       </section>

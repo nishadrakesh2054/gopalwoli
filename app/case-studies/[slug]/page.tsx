@@ -20,11 +20,11 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const post = await getPostBySlug(slug);
-  if (!post) return { title: "Article", robots: { index: false, follow: false } };
+  if (!post) return { title: "Case study", robots: { index: false, follow: false } };
   return postMetadata(post);
 }
 
-export default async function BlogArticlePage({ params }: Props) {
+export default async function CaseStudyPage({ params }: Props) {
   const { slug } = await params;
   const post = await getPostBySlug(slug);
   if (!post) notFound();
@@ -33,7 +33,7 @@ export default async function BlogArticlePage({ params }: Props) {
   return (
     <>
       <JsonLd data={postJsonLd(post)} />
-      <Breadcrumb title="Blog" asHeading={false} />
+      <Breadcrumb title="Case Studies" asHeading={false} />
       <article className="reveal py-12 md:py-16">
         <Container className="max-w-[720px]">
           <p className="text-xs font-semibold tracking-[0.12em] uppercase text-brand">{post.category}</p>
@@ -77,12 +77,12 @@ export default async function BlogArticlePage({ params }: Props) {
       {related.length > 0 ? (
         <section className="border-t border-line py-12">
           <Container>
-            <h2 className="mb-6 text-xl font-semibold text-ink">Related articles</h2>
+            <h2 className="mb-6 text-xl font-semibold text-ink">Related case studies</h2>
             <div className="reveal-stagger grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {related.map((item) => (
                 <BlogCard
                   key={item.slug}
-                  href={`/blog/${item.slug}`}
+                  href={`/case-studies/${item.slug}`}
                   image={item.image}
                   imageAlt={item.imageAlt}
                   category={item.category}

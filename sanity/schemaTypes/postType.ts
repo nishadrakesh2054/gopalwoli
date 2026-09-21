@@ -2,14 +2,14 @@ import {DocumentTextIcon} from '@sanity/icons/DocumentText'
 import {defineField, defineType} from 'sanity'
 
 /**
- * BLOG → SANITY WORKFLOW
- * 1. Create / edit a Post in Studio
+ * CASE STUDIES → SANITY WORKFLOW
+ * 1. Create / edit a Case Study (Post) in Studio
  * 2. Image, title, excerpt and description (same editor as services)
- * 3. Tags + SEO tab for the public article later
+ * 3. Tags + SEO tab for the public /case-studies page
  */
 export const postType = defineType({
   name: 'post',
-  title: 'Post',
+  title: 'Case Study',
   type: 'document',
   icon: DocumentTextIcon,
   groups: [
@@ -55,7 +55,7 @@ export const postType = defineType({
       type: 'text',
       rows: 3,
       group: 'content',
-      description: 'Short preview on the blog listing. Also used as a fallback SEO description.',
+      description: 'Short preview on the case studies listing. Also used as a fallback SEO description.',
       validation: (rule) => rule.max(220),
     }),
     defineField({
@@ -129,7 +129,7 @@ export const postType = defineType({
       title: 'Canonical URL',
       type: 'url',
       group: 'seo',
-      description: 'Optional. Leave empty to use this site’s /blog/slug URL.',
+      description: 'Optional. Leave empty to use this site’s /case-studies/slug URL.',
       validation: (rule) =>
         rule.uri({scheme: ['https']}).warning('Use a full https URL if you set a canonical.'),
     }),
@@ -139,7 +139,7 @@ export const postType = defineType({
       type: 'image',
       group: 'seo',
       options: {hotspot: true},
-      description: 'Optional 1200×630 image. Defaults to the main blog image.',
+      description: 'Optional 1200×630 image. Defaults to the main case study image.',
     }),
     defineField({
       name: 'noIndex',

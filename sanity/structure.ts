@@ -8,7 +8,7 @@ export const structure: StructureResolver = (S) =>
       S.documentTypeListItem('quoteRequest').title('Quote requests'),
       S.divider(),
       S.documentTypeListItem('service').title('Services'),
-      S.documentTypeListItem('post').title('Posts'),
+      S.documentTypeListItem('post').title('Case Studies'),
       S.documentTypeListItem('faq').title('FAQs'),
       S.documentTypeListItem('lender').title('Trusted Lenders'),
       S.documentTypeListItem('testimonial').title('Testimonials'),

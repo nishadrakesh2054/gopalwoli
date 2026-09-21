@@ -200,7 +200,7 @@ export function breadcrumbJsonLd(items: { name: string; path: string }[]) {
 }
 
 export function postCanonical(post: Pick<PostArticle, "slug" | "seo">) {
-  return post.seo.canonicalUrl || absoluteUrl(`/blog/${post.slug}`);
+  return post.seo.canonicalUrl || absoluteUrl(`/case-studies/${post.slug}`);
 }
 
 function socialImage(image?: string) {
@@ -260,7 +260,7 @@ export function postJsonLd(post: PostArticle) {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "BlogPosting",
+        "@type": "Article",
         headline: post.title,
         description: post.seo.description || post.excerpt,
         image,
@@ -292,21 +292,21 @@ export function postJsonLd(post: PostArticle) {
       },
       breadcrumbJsonLd([
         { name: "Home", path: "/" },
-        { name: "Blog", path: "/blog" },
-        { name: post.title, path: `/blog/${post.slug}` },
+        { name: "Case Studies", path: "/case-studies" },
+        { name: post.title, path: `/case-studies/${post.slug}` },
       ]),
     ],
   };
 }
 
-export function blogIndexJsonLd() {
+export function caseStudiesIndexJsonLd() {
   return {
     "@context": "https://schema.org",
-    "@type": "Blog",
-    name: `${site.name} Blog`,
+    "@type": "CollectionPage",
+    name: `${site.name} Case Studies`,
     description:
-      "General reading on home loans, first-home buying, refinancing and property finance in Canberra.",
-    url: absoluteUrl("/blog"),
+      "Client journeys and practical finance stories with Canberra mortgage broker Gopal Woli.",
+    url: absoluteUrl("/case-studies"),
     inLanguage: "en-AU",
     publisher: {
       "@id": `${site.url}/#organization`,

@@ -8,9 +8,9 @@
  * Quote form workflow:
  * website form → /api/quote → quoteRequest → Studio "Quote requests"
  * Service page workflow:
- * Studio "Services" → image, title, description (blog editor) + SEO tab
- * Blog workflow:
- * Studio "Posts" → image, title, excerpt, description, tags + SEO tab
+ * Studio "Services" → image, title, description (rich text editor) + SEO tab
+ * Case studies workflow:
+ * Studio "Posts" → image, title, excerpt, description, tags + SEO tab → /case-studies
  * Home FAQ workflow:
  * Studio "FAQs" → question + answer → home "Your Questions Answered"
  * Trusted lenders workflow:

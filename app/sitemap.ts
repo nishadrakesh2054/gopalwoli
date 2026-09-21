@@ -8,7 +8,7 @@ const staticPaths = [
   "/",
   "/about",
   "/services",
-  "/blog",
+  "/case-studies",
   "/contact",
   "/quote",
   "/credit-guide",
@@ -17,8 +17,8 @@ const staticPaths = [
 ];
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  let blogEntries: MetadataRoute.Sitemap = posts.map((post) => ({
-    url: absoluteUrl(`/blog/${post.slug}`),
+  let caseStudyEntries: MetadataRoute.Sitemap = posts.map((post) => ({
+    url: absoluteUrl(`/case-studies/${post.slug}`),
     changeFrequency: "monthly" as const,
     priority: 0.7,
   }));
@@ -28,17 +28,17 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       POST_SITEMAP_QUERY,
     );
     if (sanityPosts?.length) {
-      blogEntries = sanityPosts
+      caseStudyEntries = sanityPosts
         .filter((post) => post.slug)
         .map((post) => ({
-          url: absoluteUrl(`/blog/${post.slug}`),
+          url: absoluteUrl(`/case-studies/${post.slug}`),
           lastModified: post._updatedAt ? new Date(post._updatedAt) : undefined,
           changeFrequency: "monthly" as const,
           priority: 0.7,
         }));
     }
   } catch {
-    // Keep the local article list if Sanity is unavailable.
+    // Keep the local case study list if Sanity is unavailable.
   }
 
   let serviceEntries: MetadataRoute.Sitemap = services.map((service) => ({
@@ -68,8 +68,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const pages: MetadataRoute.Sitemap = staticPaths.map((path) => ({
     url: absoluteUrl(path),
     changeFrequency: path === "/" ? ("weekly" as const) : ("monthly" as const),
-    priority: path === "/" ? 1 : path === "/blog" ? 0.8 : 0.6,
+    priority: path === "/" ? 1 : path === "/case-studies" ? 0.8 : 0.6,
   }));
 
-  return [...pages, ...serviceEntries, ...blogEntries];
+  return [...pages, ...serviceEntries, ...caseStudyEntries];
 }
