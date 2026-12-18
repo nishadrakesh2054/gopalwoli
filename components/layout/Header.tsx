@@ -52,6 +52,7 @@ export function Header() {
             width={1200}
             height={600}
             unoptimized
+            loading="eager"
             className={`block w-auto transition-[height] duration-300 h-[65px] ${
               scrolled
                 ? "lg:h-[73px]"

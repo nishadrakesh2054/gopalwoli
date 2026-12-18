@@ -1,4 +1,5 @@
 import { DirectorMessage } from "@/components/sections/DirectorMessage";
+import { TeamSection } from "@/components/sections/TeamSection";
 import { FinalCTA } from "@/components/sections/FinalCTA";
 import { Breadcrumb } from "@/components/layout/Breadcrumb";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -6,6 +7,7 @@ import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 import { site } from "@/lib/site";
+import { getTeamMembers } from "@/lib/team";
 
 export const metadata = pageMetadata({
   title: "About Us",
@@ -44,7 +46,9 @@ const reasons = [
   "Support through conditions, valuation and settlement",
 ];
 
-export default function AboutPage() {
+export default async function AboutPage() {
+  const teamMembers = await getTeamMembers();
+
   return (
     <>
       <JsonLd
@@ -55,6 +59,7 @@ export default function AboutPage() {
       />
       <Breadcrumb title="About Us" />
       <DirectorMessage />
+      <TeamSection members={teamMembers} />
 
       <section className="reveal bg-white py-12 md:py-16">
         <Container>
