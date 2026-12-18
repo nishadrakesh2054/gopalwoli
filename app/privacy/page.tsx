@@ -7,7 +7,7 @@ import { site } from "@/lib/site";
 export const metadata = pageMetadata({
   title: "Privacy Policy",
   description:
-    "How Gopal Woli collects, uses and stores personal information when you enquire about home loans or other finance.",
+    "How Rewanta Basnet collects, uses and stores personal information when you enquire about home loans or other finance.",
   path: "/privacy",
 });
 
@@ -28,7 +28,7 @@ export default function PrivacyPage() {
         </h2>
         <span className="mt-4 mb-6 block h-[3px] w-10 bg-cta" />
         <p className="text-[17px] leading-relaxed mb-8">
-          Placeholder legal copy for layout only. Replace with a policy prepared for Gopal Woli’s
+          Placeholder legal copy for layout only. Replace with a policy prepared for Rewanta Basnet’s
           practice, credit licence arrangements and the Privacy Act 1988 (Cth) before publication.
         </p>
         {[

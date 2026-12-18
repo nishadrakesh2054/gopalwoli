@@ -79,17 +79,18 @@ export function Footer() {
         <div>
           <Link href="/" className="inline-block leading-none">
             <Image
-              src="/gopalwalilogo.png"
-              alt="Gopal Woli"
-              width={160}
-              height={118}
+              src="/logo.gif"
+              alt="Rewanta Basnet"
+              width={1200}
+              height={600}
+              unoptimized
               className="mb-3 h-[56px] w-auto"
-              sizes="76px"
+              sizes="112px"
               quality={70}
             />
           </Link>
           <p className="max-w-[30ch] text-[13.5px] leading-relaxed text-[#9aa8b5]">
-            Independent mortgage and finance broking in Canberra.
+            Mortgage and finance broking in Tasmania and Brisbane.
           </p>
           <Link
             href="/quote"

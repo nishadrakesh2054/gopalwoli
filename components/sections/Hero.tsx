@@ -8,7 +8,7 @@ export function Hero() {
     <HeroCarousel>
       <article
         className="relative min-h-[calc(100svh-65px)] lg:min-h-svh w-full min-w-full shrink-0 bg-[#eaf5fc]"
-        aria-label="Gopal Woli"
+        aria-label="Rewanta Basnet"
       >
         <Container className="relative z-10 flex min-h-[calc(100svh-65px)] lg:min-h-svh flex-col">
           <div className="relative flex flex-1 items-center py-12 md:py-16">
@@ -18,8 +18,8 @@ export function Hero() {
                   <HeroCopyAnchor />
                 </div>
                 <div className="hero-enter lg:absolute lg:inset-x-0 lg:top-0">
-                  <p className="mb-3 text-[20px] font-bold tracking-[0.08em] text-cta uppercase sm:text-[24px] md:text-[28px]">
-                    Gopal Woli
+                  <p className="mb-3 text-[16px] font-bold tracking-[0.08em] text-cta uppercase sm:text-[20px] md:text-[22px]">
+                    Rewanta Basnet
                   </p>
                   <p className="text-[24px] leading-snug font-bold tracking-tight text-ink sm:text-[32px] sm:leading-[1.15] md:text-[42px] md:leading-[1.12]">
                     Trusted, Best &amp; Top Mortgage Broker in Australia!
@@ -43,12 +43,20 @@ export function Hero() {
               </div>
 
               <div className="relative mx-auto flex h-[320px] w-full max-w-[380px] items-center justify-center sm:h-[400px] lg:absolute lg:top-1/2 lg:right-0 lg:mx-0 lg:h-[min(540px,calc(100svh-12rem))] lg:max-w-[460px] lg:-translate-y-1/2">
+                <span
+                  className="absolute bottom-0 left-1/2 z-0 h-8 w-[82%] -translate-x-1/2 rounded-[50%] bg-[#17202b]/35 blur-xl"
+                  aria-hidden="true"
+                />
+                <span
+                  className="absolute bottom-1 left-1/2 z-0 h-2.5 w-[60%] -translate-x-1/2 rounded-[50%] bg-[#17202b]/25 blur-md"
+                  aria-hidden="true"
+                />
                 <Image
-                  src="/woli.webp"
-                  alt="Gopal Woli, mortgage broker in Canberra"
-                  width={720}
-                  height={1080}
-                  className="h-full w-auto max-h-full object-contain object-center"
+                  src="/director-hero.png"
+                  alt="Rewanta Basnet, mortgage broker serving Tasmania and Brisbane"
+                  width={1143}
+                  height={1376}
+                  className="relative z-10 h-full w-auto max-h-full object-contain object-center"
                   sizes="(min-width: 1024px) 40vw, 80vw"
                   priority
                   fetchPriority="high"
@@ -123,7 +131,7 @@ function HomeLoansCopy() {
         families across Australia.
       </p>
       <p className="mt-2.5 text-[13px] font-medium text-ink sm:mt-3 sm:text-[14px]">
-        Based in Belconnen, Canberra, ACT
+        Serving Tasmania and Brisbane
       </p>
       <div className="mt-6 flex flex-wrap gap-2 sm:mt-8 sm:gap-3">
         <Button href="/quote" size="xs">

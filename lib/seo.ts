@@ -3,21 +3,21 @@ import type { PostArticle } from "@/lib/posts";
 import type { Service } from "@/lib/services";
 import { absoluteUrl, site } from "@/lib/site";
 
-export const defaultTitle = "Gopal Woli | Mortgage Broker Canberra";
+export const defaultTitle = "Rewanta Basnet | Mortgage Broker in Tasmania and Brisbane";
 export const defaultDescription =
-  "Canberra mortgage broker for home loans, first-home buying, refinancing and investment finance in Belconnen, ACT.";
+  "Mortgage broker serving Tasmania and Brisbane for home loans, first-home buying, refinancing and investment finance.";
 
 const defaultKeywords = [
-  "Canberra mortgage broker",
-  "home loans Canberra",
-  "first home buyer Canberra",
-  "refinancing ACT",
+  "mortgage broker Tasmania",
+  "home loans Brisbane",
+  "first home buyer Tasmania",
+  "refinancing Brisbane",
   "investment property loan",
-  "Belconnen mortgage broker",
+  "mortgage broker Brisbane",
 ];
 
 export function logoUrl() {
-  return absoluteUrl("/gopalwalilogo.png");
+  return absoluteUrl("/logo.gif");
 }
 
 export function ogImageUrl() {
@@ -83,24 +83,12 @@ function organizationLd() {
     logo: {
       "@type": "ImageObject",
       url: logoUrl(),
-      width: 200,
-      height: 148,
+      width: 1200,
+      height: 600,
     },
     image: ogImageUrl(),
     email: site.email,
     telephone: site.phone,
-    address: postalAddressLd(),
-  };
-}
-
-function postalAddressLd() {
-  return {
-    "@type": "PostalAddress",
-    streetAddress: "Level 1, Unit 11 2-10 Oatley Court",
-    addressLocality: "Belconnen",
-    addressRegion: "ACT",
-    postalCode: "2617",
-    addressCountry: "AU",
   };
 }
 
@@ -130,7 +118,7 @@ export function homeJsonLd(faqs: { q: string; a: string }[]) {
         "@type": ["FinancialService", "LocalBusiness"],
         "@id": `${site.url}/#business`,
         name: site.name,
-        alternateName: "Gopal Woli Mortgage Broker",
+        alternateName: "Rewanta Basnet Mortgage Broker",
         description: defaultDescription,
         url: site.url,
         image: [logoUrl(), ogImageUrl()],
@@ -139,10 +127,9 @@ export function homeJsonLd(faqs: { q: string; a: string }[]) {
         telephone: site.phone,
         priceRange: "$$",
         currenciesAccepted: "AUD",
-        address: postalAddressLd(),
         areaServed: [
-          { "@type": "City", name: "Canberra" },
-          { "@type": "AdministrativeArea", name: "Australian Capital Territory" },
+          { "@type": "AdministrativeArea", name: "Tasmania" },
+          { "@type": "City", name: "Brisbane" },
           { "@type": "Country", name: "Australia" },
         ],
         knowsLanguage: ["en", "ne", "hi"],
@@ -154,7 +141,6 @@ export function homeJsonLd(faqs: { q: string; a: string }[]) {
           "@type": "Person",
           name: site.name,
           jobTitle: "Mortgage Broker",
-          address: postalAddressLd(),
         },
         openingHours: "Mo-Su by appointment",
         hasCredential: {
@@ -305,7 +291,7 @@ export function caseStudiesIndexJsonLd() {
     "@type": "CollectionPage",
     name: `${site.name} Case Studies`,
     description:
-      "Client journeys and practical finance stories with Canberra mortgage broker Gopal Woli.",
+      "Client journeys and practical finance stories with mortgage broker Rewanta Basnet, serving Tasmania and Brisbane.",
     url: absoluteUrl("/case-studies"),
     inLanguage: "en-AU",
     publisher: {
@@ -371,7 +357,7 @@ export function serviceJsonLd(service: Service) {
         description: service.seo?.description || service.summary,
         image: socialImage(service.seo?.image || service.image),
         url: canonical,
-        areaServed: "Canberra",
+        areaServed: ["Tasmania", "Brisbane"],
         provider: {
           "@id": `${site.url}/#organization`,
           "@type": "Organization",

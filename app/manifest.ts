@@ -24,9 +24,9 @@ export default function manifest(): MetadataRoute.Manifest {
         type: "image/png",
       },
       {
-        src: "/gopalwalilogo.png",
-        sizes: "200x148",
-        type: "image/png",
+        src: "/logo.gif",
+        sizes: "1200x600",
+        type: "image/gif",
       },
     ],
   };

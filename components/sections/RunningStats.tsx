@@ -2,10 +2,10 @@ import Image from "next/image";
 import { Container } from "@/components/ui/Container";
 
 const stats = [
-  { value: "12", label: "Years in industry" },
-  { value: "30", label: "Award Winner" },
-  { value: "1,500", label: "Happy Clients" },
-  { value: "5", label: "Ratings" },
+  { value: "5,000+", label: "Customers" },
+  { value: "15+", label: "Years" },
+  { value: "150+", label: "Members" },
+  { value: "120+", label: "Lenders" },
 ];
 
 export function RunningStats() {

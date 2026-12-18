@@ -15,20 +15,29 @@ export function DirectorMessage() {
           </h2>
         </div>
 
-        <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-stretch">
-          <div className="relative min-h-[320px] overflow-hidden rounded-2xl lg:min-h-[460px]">
-            <Image
-              src="/director.jpeg"
-              alt="Gopal Woli, Director and mortgage broker"
-              fill
-              className="object-cover object-[center_18%]"
-              sizes="(min-width: 1024px) 50vw, 100vw"
-              quality={65}
+        <div className="grid items-stretch gap-8 lg:grid-cols-2 lg:gap-12">
+          <div className="relative min-h-[420px] overflow-hidden rounded-2xl bg-[radial-gradient(circle_at_18%_82%,rgba(253,116,30,0.16),transparent_30%),linear-gradient(135deg,#eaf5fc_0%,#f8fbfd_55%,#fff0e8_100%)] lg:min-h-[520px]">
+            <span
+              className="absolute top-8 right-8 h-24 w-24 rounded-full border-[10px] border-brand/10"
+              aria-hidden="true"
             />
-            <span className="absolute bottom-0 left-0 h-1 w-full bg-cta" aria-hidden="true" />
+            <span
+              className="absolute bottom-7 left-7 h-20 w-20 rounded-full bg-cta/15 blur-xl"
+              aria-hidden="true"
+            />
+            <div className="absolute top-1/2 left-1/2 z-10 aspect-[1000/1204] w-[min(82%,330px)] -translate-x-1/2 -translate-y-1/2 overflow-hidden rounded-[1.5rem] border-[6px] border-white bg-white shadow-[0_18px_45px_rgba(23,32,43,0.18)] ring-1 ring-brand/10 lg:w-[min(82%,430px)]">
+              <Image
+                src="/director.webp"
+                alt="Rewanta Basnet, Director and mortgage broker"
+                fill
+                className="object-contain"
+                sizes="(min-width: 1024px) 430px, 330px"
+                quality={75}
+              />
+            </div>
           </div>
 
-          <div className="relative flex flex-col justify-center rounded-2xl bg-white p-6 md:p-8">
+          <div className="relative flex flex-col justify-start rounded-2xl bg-white p-6 md:p-8">
             <span
               className="mb-2 block font-serif text-[72px] leading-[0.7] text-cta"
               aria-hidden="true"
@@ -36,21 +45,17 @@ export function DirectorMessage() {
               “
             </span>
             <p className="text-[16px] leading-relaxed text-body">
-              At our services, we are committed to helping Australians achieve their dreams of
-              homeownership. With over a decade of experience in the mortgage industry, our team of
-              licensed professionals has helped thousands of clients secure the best possible loan
-              solutions. Whether you&apos;re a first-time buyer, investor, or looking to refinance, we
-              have the expertise and lender network to get you the best rates and terms available.
+              I help people buying a first home, refinancing, or exploring an investment loan
+              understand their options and the steps involved.
             </p>
-            <span
-              className="mt-2 block text-right font-serif text-[72px] leading-[0.55] text-cta"
-              aria-hidden="true"
-            >
-              ”
-            </span>
-            <div className="mt-6 border-t border-line pt-5">
-              <p className="text-[17px] font-semibold text-ink">Gopal Woli</p>
-              <p className="mt-1 text-[13.5px] text-muted">Director, Mortgage Broker · Belconnen, ACT</p>
+            <p className="mt-4 text-[16px] leading-relaxed text-body">
+              We start with your goals and circumstances, compare suitable lending options, and
+              explain the trade-offs. I stay in touch through the application and settlement process,
+              so you know what to expect and what to prepare next.
+            </p>
+            <div className="mt-auto border-t border-line pt-5">
+              <p className="text-[17px] font-semibold text-ink">Rewanta Basnet</p>
+              <p className="mt-1 text-[13.5px] text-muted">Director, Mortgage Broker · Tasmania and Brisbane</p>
             </div>
           </div>
         </div>

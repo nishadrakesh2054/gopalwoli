@@ -4,7 +4,7 @@ import { Container } from "@/components/ui/Container";
 
 export function FinalCTA({
   title = "Let’s Find the Right Finance Solution for You",
-  body = "Get in touch with Gopal Woli today for a free, no-obligation quote.",
+  body = "Get in touch with Rewanta Basnet today for a free, no-obligation quote.",
   cta = "Get a Free Quote",
   href = "/quote",
 }: {

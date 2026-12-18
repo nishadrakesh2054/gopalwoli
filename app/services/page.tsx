@@ -10,9 +10,9 @@ import { breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 export const metadata: Metadata = pageMetadata({
   title: "Services",
   description:
-    "Home loans, house and land, investment, refinancing, commercial, SMSF, business, vehicle and personal finance in Canberra.",
+    "Home loans, house and land, investment, refinancing, commercial, SMSF, business, vehicle and personal finance in Tasmania and Brisbane.",
   path: "/services",
-  ogTitle: "Finance services in Canberra | Gopal Woli",
+  ogTitle: "Finance services in Tasmania and Brisbane | Rewanta Basnet",
 });
 
 export default async function ServicesPage() {

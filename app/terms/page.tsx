@@ -7,7 +7,7 @@ import { site } from "@/lib/site";
 export const metadata = pageMetadata({
   title: "Terms & Conditions",
   description:
-    "Website terms for using Gopal Woli’s Canberra mortgage broking site, including general information and credit assistance notes.",
+    "Website terms for using Rewanta Basnet’s mortgage broking site serving Tasmania and Brisbane, including general information and credit assistance notes.",
   path: "/terms",
 });
 

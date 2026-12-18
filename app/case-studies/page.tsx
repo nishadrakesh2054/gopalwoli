@@ -9,9 +9,9 @@ import { caseStudiesIndexJsonLd, pageMetadata } from "@/lib/seo";
 export const metadata: Metadata = pageMetadata({
   title: "Case Studies",
   description:
-    "Real client outcomes and finance journeys with Canberra mortgage broker Gopal Woli — first home, refinance, investment and more.",
+    "Real client outcomes and finance journeys with mortgage broker Rewanta Basnet in Tasmania and Brisbane — first home, refinance, investment and more.",
   path: "/case-studies",
-  ogTitle: "Case studies | Gopal Woli Mortgage Broker",
+  ogTitle: "Case studies | Rewanta Basnet Mortgage Broker",
 });
 
 export default async function CaseStudiesPage() {

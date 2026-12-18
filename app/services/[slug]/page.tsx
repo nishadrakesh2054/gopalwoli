@@ -88,7 +88,7 @@ export default async function ServiceDetailPage({ params }: Props) {
               <li key={step.title} className="bg-white p-5 text-center">
                 <span className="relative mx-auto mb-3 flex h-14 w-14 items-center justify-center">
                   <span className="absolute inset-0 rounded-full border-2 border-brand" aria-hidden="true" />
-                  <span className="absolute inset-[5px] rounded-full bg-[#fff4e8]" aria-hidden="true" />
+                  <span className="absolute inset-[5px] rounded-full bg-[#fff0e8]" aria-hidden="true" />
                   <span className="relative text-[14px] font-bold tracking-tight text-cta">
                     {String(index + 1).padStart(2, "0")}
                   </span>
@@ -115,7 +115,7 @@ export default async function ServiceDetailPage({ params }: Props) {
           <div className="reveal-stagger grid gap-5 md:grid-cols-3">
             {service.benefits.map((item) => (
               <div key={item.title} className="bg-sky p-6">
-                <span className="mb-3 inline-flex h-6 w-6 items-center justify-center rounded-full bg-[#fff4e8] text-cta">
+                <span className="mb-3 inline-flex h-6 w-6 items-center justify-center rounded-full bg-[#fff0e8] text-cta">
                   <CheckIcon />
                 </span>
                 <h3 className="text-[16px] font-semibold text-ink">{item.title}</h3>

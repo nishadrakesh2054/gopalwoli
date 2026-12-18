@@ -17,6 +17,8 @@
  * Studio "Trusted Lenders" → image + link → home "Our Trusted Lenders"
  * Testimonials workflow:
  * Studio "Testimonials" → name + description → home "Real People. Real Experiences."
+ * Team workflow:
+ * Studio "Team members" → name, optional photo, optional position → add members for the About page
  */
 
 import {visionTool} from '@sanity/vision'

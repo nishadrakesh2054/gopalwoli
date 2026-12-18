@@ -33,7 +33,7 @@ export function Process() {
                   aria-hidden="true"
                 />
                 <span
-                  className="absolute inset-[5px] rounded-full bg-[#fff4e8]"
+                  className="absolute inset-[5px] rounded-full bg-[#fff0e8]"
                   aria-hidden="true"
                 />
                 <span className="relative text-[15px] font-bold tracking-tight text-cta">

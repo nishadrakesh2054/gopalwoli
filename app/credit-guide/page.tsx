@@ -6,7 +6,7 @@ import { site } from "@/lib/site";
 
 export const metadata = pageMetadata({
   title: "Credit Guide",
-  description: `Credit Guide for Gopal Woli, Credit Representative ${site.creditRep} of ${site.licensee}, Australian Credit Licence ${site.acl}.`,
+  description: `Credit Guide for Rewanta Basnet, Credit Representative ${site.creditRep} of ${site.licensee}, Australian Credit Licence ${site.acl}.`,
   path: "/credit-guide",
 });
 

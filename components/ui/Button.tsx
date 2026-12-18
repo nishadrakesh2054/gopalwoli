@@ -12,7 +12,7 @@ type Props = {
 };
 
 const styles = {
-  primary: "bg-cta text-white hover:bg-cta-dark",
+  primary: "bg-[#FD741E] text-white hover:bg-[#E85E0C]",
   secondary: "bg-brand text-white hover:bg-brand-dark",
   outline: "border border-brand text-brand hover:bg-brand hover:text-white",
   outlineLight: "border border-white/70 text-white hover:bg-white hover:text-navy",

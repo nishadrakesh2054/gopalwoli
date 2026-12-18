@@ -51,7 +51,7 @@ export const services: Service[] = [
     ],
     benefits: [
       { title: "A plan before you inspect", body: "Knowing a borrowing range reduces the chance of offering on homes the file cannot support." },
-      { title: "Scheme questions, answered carefully", body: "We discuss what may apply in the ACT or other states. Eligibility is confirmed against current government rules." },
+      { title: "Scheme questions, answered carefully", body: "We discuss what may apply in Tasmania, Queensland or other states. Eligibility is confirmed against current government rules." },
       { title: "A clear document list", body: "You will know which payslips, statements and identification to collect." },
     ],
     faqs: [

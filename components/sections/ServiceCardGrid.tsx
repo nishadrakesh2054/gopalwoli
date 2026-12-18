@@ -86,7 +86,7 @@ export function ServiceCardGrid({
         const icon = card?.icon ?? "home";
         const tone = card?.tone ?? "brand";
         const iconWrap =
-          tone === "cta" ? "bg-[#fff4e8] text-cta" : "bg-[#e8f3fb] text-brand";
+          tone === "cta" ? "bg-[#fff0e8] text-cta" : "bg-[#e8f3fb] text-brand";
 
         return (
           <article

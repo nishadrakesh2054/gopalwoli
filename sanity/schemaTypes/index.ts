@@ -8,6 +8,7 @@ import {serviceType} from './serviceType'
 import {faqType} from './faqType'
 import {lenderType} from './lenderType'
 import {testimonialType} from './testimonialType'
+import {teamMemberType} from './teamMemberType'
 
 export const schema: { types: SchemaTypeDefinition[] } = {
   types: [
@@ -18,6 +19,7 @@ export const schema: { types: SchemaTypeDefinition[] } = {
     faqType,
     lenderType,
     testimonialType,
+    teamMemberType,
     blockContentType,
   ],
 }

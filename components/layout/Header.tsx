@@ -8,7 +8,7 @@ import { nav } from "@/lib/nav";
 import { Container } from "@/components/ui/Container";
 
 const headerCtaClass =
-  "h-10 items-center justify-center px-5 rounded-full bg-cta text-[13px] font-semibold text-white no-underline transition-all duration-300 hover:bg-cta-dark hover:shadow-[0_8px_18px_rgba(247,148,29,0.35)] hover:-translate-y-px";
+  "h-10 items-center justify-center px-5 rounded-full bg-cta text-[13px] font-semibold text-white no-underline transition-all duration-300 hover:bg-cta-dark hover:shadow-[0_8px_18px_rgba(253,116,30,0.35)] hover:-translate-y-px";
 
 export function Header() {
   const pathname = usePathname();
@@ -47,16 +47,17 @@ export function Header() {
           onClick={() => setOpen(false)}
         >
           <Image
-            src="/gopalwalilogo.png"
-            alt="Gopal Woli"
-            width={160}
-            height={118}
+            src="/logo.gif"
+            alt="Rewanta Basnet"
+            width={1200}
+            height={600}
+            unoptimized
             className={`block w-auto transition-[height] duration-300 h-[65px] ${
               scrolled
                 ? "lg:h-[73px]"
                 : "lg:h-[117px] lg:drop-shadow-[0_1px_2px_rgba(255,255,255,0.9)]"
             }`}
-            sizes="(min-width: 1024px) 158px, 88px"
+            sizes="(min-width: 1024px) 234px, 130px"
             quality={70}
           />
         </Link>

@@ -12,4 +12,5 @@ export const structure: StructureResolver = (S) =>
       S.documentTypeListItem('faq').title('FAQs'),
       S.documentTypeListItem('lender').title('Trusted Lenders'),
       S.documentTypeListItem('testimonial').title('Testimonials'),
+      S.documentTypeListItem('teamMember').title('Team members'),
     ])

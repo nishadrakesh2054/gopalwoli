@@ -53,7 +53,7 @@ export function HeroCarousel({ children }: { children: ReactNode }) {
             type="button"
             role="tab"
             aria-selected={index === i}
-            aria-label={i === 0 ? "Show Gopal Woli slide" : "Show home loans slide"}
+            aria-label={i === 0 ? "Show Rewanta Basnet slide" : "Show home loans slide"}
             className={`h-1 rounded-full transition-all duration-300 ${
               index === i ? "w-3.5 bg-cta" : "w-1 bg-brand/30 hover:bg-brand/50"
             }`}

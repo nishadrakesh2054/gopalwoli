@@ -24,7 +24,7 @@ export function WhyChooseUs() {
         <div className="mb-10">
           <p className="flex items-center gap-2.5 text-[12px] font-semibold tracking-[0.16em] uppercase text-brand mb-3">
             <span className="h-[2px] w-6 bg-cta" aria-hidden="true" />
-            Why choose Gopal Woli
+            Why choose Rewanta Basnet
           </p>
           <h2 className="text-[24px] leading-snug font-bold tracking-tight text-ink text-balance sm:text-[32px] sm:leading-[1.15] md:text-[42px] md:max-w-[18ch]">
             Expert Mortgage Solutions for Your Dream Home
@@ -54,7 +54,7 @@ export function WhyChooseUs() {
             <ul className="space-y-3 text-[14.5px] text-ink">
               {points.map((point) => (
                 <li key={point} className="flex gap-3">
-                  <span className="mt-0.5 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#fff4e8] text-cta">
+                  <span className="mt-0.5 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#fff0e8] text-cta">
                     <CheckIcon />
                   </span>
                   {point}

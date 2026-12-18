@@ -7,7 +7,7 @@ import { breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "Get a Free Quote",
   description:
-    "Request a conversation about home loans, refinancing or other finance with Canberra mortgage broker Gopal Woli.",
+    "Request a conversation about home loans, refinancing or other finance with Rewanta Basnet in Tasmania and Brisbane.",
   path: "/quote",
 });
 

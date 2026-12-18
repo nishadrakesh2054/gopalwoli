@@ -1,6 +1,5 @@
 import { ContactForm } from "@/components/forms/ContactForm";
 import { Breadcrumb } from "@/components/layout/Breadcrumb";
-import { OfficeMap } from "@/components/layout/OfficeMap";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
@@ -10,7 +9,7 @@ import { site } from "@/lib/site";
 export const metadata = pageMetadata({
   title: "Contact",
   description:
-    "Call, email or request a consultation with Canberra mortgage broker Gopal Woli in Belconnen, ACT.",
+    "Call, email or request a consultation with Rewanta Basnet for mortgage and finance services in Tasmania and Brisbane.",
   path: "/contact",
 });
 
@@ -78,9 +77,6 @@ export default function ContactPage() {
           </div>
         </Container>
 
-        <Container className="mt-6">
-          <OfficeMap />
-        </Container>
       </section>
     </>
   );

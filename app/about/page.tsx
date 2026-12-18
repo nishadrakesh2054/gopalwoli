@@ -10,14 +10,14 @@ import { site } from "@/lib/site";
 export const metadata = pageMetadata({
   title: "About Us",
   description:
-    "Meet Gopal Woli, a Canberra mortgage broker in Belconnen. Home loans, refinancing and finance guidance in English, Nepali and Hindi.",
+    "Meet Rewanta Basnet, a mortgage broker serving Tasmania and Brisbane. Home loans, refinancing and finance guidance in English, Nepali and Hindi.",
   path: "/about",
 });
 
 const whoWeHelp = [
   {
     title: "Home buyers",
-    body: "First-home buyers and families looking to purchase or move in the ACT and across Australia.",
+    body: "First-home buyers and families looking to purchase or move in Tasmania, Brisbane and across Australia.",
   },
   {
     title: "Investors",
@@ -76,8 +76,8 @@ export default function AboutPage() {
             ))}
           </div>
           <p className="mt-6 max-w-2xl text-[14.5px] leading-relaxed text-muted">
-            Consultations are available in {site.languages}. Meetings can be arranged at the Belconnen
-            office or by phone and video.
+            Consultations are available in {site.languages}. Meetings can be arranged by phone and video
+            for clients in Tasmania and Brisbane.
           </p>
         </Container>
       </section>
@@ -98,7 +98,7 @@ export default function AboutPage() {
               <li key={item.title} className="bg-white p-5 text-center">
                 <span className="relative mx-auto mb-3 flex h-14 w-14 items-center justify-center">
                   <span className="absolute inset-0 rounded-full border-2 border-brand" aria-hidden="true" />
-                  <span className="absolute inset-[5px] rounded-full bg-[#fff4e8]" aria-hidden="true" />
+                  <span className="absolute inset-[5px] rounded-full bg-[#fff0e8]" aria-hidden="true" />
                   <span className="relative text-[14px] font-bold tracking-tight text-cta">
                     {String(index + 1).padStart(2, "0")}
                   </span>
@@ -125,7 +125,7 @@ export default function AboutPage() {
           <div className="reveal-stagger grid gap-4 md:grid-cols-2">
             {reasons.map((reason) => (
               <div key={reason} className="flex gap-3 bg-sky p-5">
-                <span className="mt-0.5 inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#fff4e8] text-cta">
+                <span className="mt-0.5 inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#fff0e8] text-cta">
                   <CheckIcon />
                 </span>
                 <p className="text-[15px] leading-relaxed text-ink">{reason}</p>

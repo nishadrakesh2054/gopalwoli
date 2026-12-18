@@ -86,7 +86,7 @@ export const postType = defineType({
       title: 'Author',
       type: 'string',
       group: 'content',
-      initialValue: 'Gopal Woli',
+      initialValue: 'Rewanta Basnet',
       validation: (rule) => rule.required(),
     }),
     defineField({
